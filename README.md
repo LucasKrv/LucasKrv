@@ -1,4 +1,4 @@
-### Olá, pessoal! Eu me chamo Lucas 👋
+### Olá, pessoal!
 
 <p align="left">
   <a href="https://www.linkedin.com/in/lucas-b-carvalho" target="_blank">
@@ -7,8 +7,6 @@
   </p>
 
 ---
-
-  # Olá, eu sou o Lucas Bontempo 👋
 
 ### Analista de Infraestrutura & Cibersegurança | Cloud & SecOps
 
